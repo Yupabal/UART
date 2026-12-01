@@ -1,0 +1,325 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 15484 >>
+stream
+q 0.60 w 0.090 0.160 0.290 rg 0.00 768.00 595.00 74.00 re f Q
+q 0.60 w 0.160 0.420 0.720 rg 0.00 765.00 595.00 3.00 re f Q
+BT /F2 15.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 40.00 812.00 Tm (UART Slave \(ass_uart_slave\) - Post-Synthesis STA Comparison) Tj ET
+BT /F1 9.00 Tf 0.820 0.880 0.960 rg 1 0 0 1 40.00 793.00 Tm (40 MHz Realistic Spec vs. 100 MHz Over-Constraint  |  Device: xc7z020clg400-1  |  Tool: Vivado v2024.2) Tj ET
+BT /F3 7.60 Tf 0.720 0.820 0.940 rg 1 0 0 1 40.00 779.00 Tm (Baseline: 20261130_185431_40MHz_realistic   vs.   Experiment: 20261130_213219_100MHz_over) Tj ET
+q 0.60 w 0.950 0.970 0.990 rg 0.820 0.860 0.910 RG 40.00 698.00 121.25 54.00 re B Q
+q 0.60 w 0.160 0.420 0.720 rg 40.00 748.50 121.25 3.50 re f Q
+BT /F2 7.20 Tf 0.320 0.370 0.440 rg 1 0 0 1 48.00 736.00 Tm (CLOCK TARGET) Tj ET
+BT /F2 12.00 Tf 0.110 0.130 0.170 rg 1 0 0 1 48.00 719.00 Tm (40 vs 100 MHz) Tj ET
+BT /F1 7.40 Tf 0.320 0.370 0.440 rg 1 0 0 1 48.00 706.00 Tm (25.0 ns vs 10.0 ns) Tj ET
+q 0.60 w 0.950 0.970 0.990 rg 0.820 0.860 0.910 RG 171.25 698.00 121.25 54.00 re B Q
+q 0.60 w 0.080 0.550 0.520 rg 171.25 748.50 121.25 3.50 re f Q
+BT /F2 7.20 Tf 0.320 0.370 0.440 rg 1 0 0 1 179.25 736.00 Tm (EST. INTERNAL Fmax) Tj ET
+BT /F2 12.00 Tf 0.110 0.130 0.170 rg 1 0 0 1 179.25 719.00 Tm (~167.1 MHz) Tj ET
+BT /F1 7.40 Tf 0.320 0.370 0.440 rg 1 0 0 1 179.25 706.00 Tm (Tmin = 5.985 ns \(MET\)) Tj ET
+q 0.60 w 0.950 0.970 0.990 rg 0.820 0.860 0.910 RG 302.50 698.00 121.25 54.00 re B Q
+q 0.60 w 0.090 0.160 0.290 rg 302.50 748.50 121.25 3.50 re f Q
+BT /F2 7.20 Tf 0.320 0.370 0.440 rg 1 0 0 1 310.50 736.00 Tm (SLICE LUTs \(AREA\)) Tj ET
+BT /F2 12.00 Tf 0.110 0.130 0.170 rg 1 0 0 1 310.50 719.00 Tm (527 \(0.99%\)) Tj ET
+BT /F1 7.40 Tf 0.320 0.370 0.440 rg 1 0 0 1 310.50 706.00 Tm (Unchanged at 100 MHz) Tj ET
+q 0.60 w 0.950 0.970 0.990 rg 0.820 0.860 0.910 RG 433.75 698.00 121.25 54.00 re B Q
+q 0.60 w 0.080 0.450 0.200 rg 433.75 748.50 121.25 3.50 re f Q
+BT /F2 7.20 Tf 0.320 0.370 0.440 rg 1 0 0 1 441.75 736.00 Tm (SLICE REGISTERS) Tj ET
+BT /F2 12.00 Tf 0.110 0.130 0.170 rg 1 0 0 1 441.75 719.00 Tm (1,149 \(1.08%\)) Tj ET
+BT /F1 7.40 Tf 0.320 0.370 0.440 rg 1 0 0 1 441.75 706.00 Tm (0 Latches | 100% MET) Tj ET
+q 0.60 w 0.160 0.420 0.720 rg 40.00 667.00 4.00 15.00 re f Q
+BT /F2 11.00 Tf 0.090 0.160 0.290 rg 1 0 0 1 50.00 670.50 Tm (1.  XDC Constraint Comparison \(40 MHz Spec vs. 100 MHz Over-Constraint\)) Tj ET
+q 0.80 w 0.820 0.860 0.910 RG 40.00 663.00 m 555.00 663.00 l S Q
+q 0.50 w 0.090 0.160 0.290 rg 0.090 0.160 0.290 RG 40.00 636.50 515.00 19.50 re B Q
+BT /F2 8.30 Tf 1.000 1.000 1.000 rg 1 0 0 1 46.00 642.50 Tm (Constraint Parameter) Tj ET
+BT /F2 8.30 Tf 1.000 1.000 1.000 rg 1 0 0 1 213.88 642.50 Tm (40MHz_realistic) Tj ET
+BT /F2 8.30 Tf 1.000 1.000 1.000 rg 1 0 0 1 347.85 642.50 Tm (100MHz_over) Tj ET
+BT /F2 8.30 Tf 1.000 1.000 1.000 rg 1 0 0 1 461.38 642.50 Tm (Delta / Purpose) Tj ET
+q 0.40 w 1.000 1.000 1.000 rg 0.820 0.860 0.910 RG 40.00 619.00 515.00 17.50 re B Q
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 46.00 623.70 Tm (Primary Clock \(clk\)) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 210.60 623.70 Tm (25.000 ns \(40 MHz\)) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 333.55 623.70 Tm (10.000 ns \(100 MHz\)) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 460.15 623.70 Tm (-15.000 ns \(2.5x\)) Tj ET
+q 0.40 w 0.970 0.980 0.995 rg 0.820 0.860 0.910 RG 40.00 601.50 515.00 17.50 re B Q
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 46.00 606.20 Tm (Input Jitter \(set_input_jitter\)) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 212.65 606.20 Tm (0.200 ns \(200 ps\)) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 337.65 606.20 Tm (0.200 ns \(200 ps\)) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 486.80 606.20 Tm (Same) Tj ET
+q 0.40 w 1.000 1.000 1.000 rg 0.820 0.860 0.910 RG 40.00 584.00 515.00 17.50 re B Q
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 46.00 588.70 Tm (Clock Uncertainty \(-setup\)) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 212.65 588.70 Tm (0.500 ns \(500 ps\)) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 337.65 588.70 Tm (0.500 ns \(500 ps\)) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 456.05 588.70 Tm (Total Unc: 0.606 ns) Tj ET
+q 0.40 w 0.970 0.980 0.995 rg 0.820 0.860 0.910 RG 40.00 566.50 515.00 17.50 re B Q
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 46.00 571.20 Tm (RX Input \(ser_in max_delay\)) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 194.20 571.20 Tm (10.000 ns \(-datapath_only\)) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 321.25 571.20 Tm (5.000 ns \(-datapath_only\)) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 460.15 571.20 Tm (-5.000 ns tighter) Tj ET
+q 0.40 w 1.000 1.000 1.000 rg 0.820 0.860 0.910 RG 40.00 549.00 515.00 17.50 re B Q
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 46.00 553.70 Tm (TX Output \(ser_out max_delay\)) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 194.20 553.70 Tm (10.000 ns \(-datapath_only\)) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 321.25 553.70 Tm (6.000 ns \(-datapath_only\)) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 460.15 553.70 Tm (-4.000 ns tighter) Tj ET
+q 0.40 w 0.970 0.980 0.995 rg 0.820 0.860 0.910 RG 40.00 531.50 515.00 17.50 re B Q
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 46.00 536.20 Tm (Async Reset & Static Dev Addr) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 194.20 536.20 Tm (false_path \(rstb, dev_adr\)) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 319.20 536.20 Tm (false_path \(rstb, dev_adr\)) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 462.20 536.20 Tm (Same \(ASYNC/IOB\)) Tj ET
+q 0.60 w 0.160 0.420 0.720 rg 40.00 502.50 4.00 15.00 re f Q
+BT /F2 11.00 Tf 0.090 0.160 0.290 rg 1 0 0 1 50.00 506.00 Tm (2.  Post-Synthesis Timing & Area Summary) Tj ET
+q 0.80 w 0.820 0.860 0.910 RG 40.00 498.50 m 555.00 498.50 l S Q
+q 0.50 w 0.090 0.160 0.290 rg 0.090 0.160 0.290 RG 40.00 472.00 515.00 19.50 re B Q
+BT /F2 8.30 Tf 1.000 1.000 1.000 rg 1 0 0 1 46.00 478.00 Tm (Metric \(Vivado 2024.2\)) Tj ET
+BT /F2 8.30 Tf 1.000 1.000 1.000 rg 1 0 0 1 253.88 478.00 Tm (40MHz_realistic) Tj ET
+BT /F2 8.30 Tf 1.000 1.000 1.000 rg 1 0 0 1 367.85 478.00 Tm (100MHz_over) Tj ET
+BT /F2 8.30 Tf 1.000 1.000 1.000 rg 1 0 0 1 459.05 478.00 Tm (Status) Tj ET
+BT /F2 8.30 Tf 1.000 1.000 1.000 rg 1 0 0 1 516.29 478.00 Tm (Delta) Tj ET
+q 0.40 w 1.000 1.000 1.000 rg 0.820 0.860 0.910 RG 40.00 454.50 515.00 17.50 re B Q
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 46.00 459.20 Tm (Design WNS \(Worst Setup / Max Delay\)) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 269.05 459.20 Tm (+5.434 ns) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 374.05 459.20 Tm (+1.434 ns) Tj ET
+q 0.60 w 0.870 0.960 0.900 rg 455.50 457.50 34.00 11.50 re f Q
+BT /F2 8.20 Tf 0.080 0.450 0.200 rg 1 0 0 1 465.86 459.20 Tm (MET) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 509.05 459.20 Tm (-4.000 ns) Tj ET
+q 0.40 w 0.970 0.980 0.995 rg 0.820 0.860 0.910 RG 40.00 437.00 515.00 17.50 re B Q
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 46.00 441.70 Tm (Internal FF->FF Setup Slack) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 267.00 441.70 Tm (+19.015 ns) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 374.05 441.70 Tm (+4.015 ns) Tj ET
+q 0.60 w 0.870 0.960 0.900 rg 455.50 440.00 34.00 11.50 re f Q
+BT /F2 8.20 Tf 0.080 0.450 0.200 rg 1 0 0 1 465.86 441.70 Tm (MET) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 507.00 441.70 Tm (-15.000 ns) Tj ET
+q 0.40 w 1.000 1.000 1.000 rg 0.820 0.860 0.910 RG 40.00 419.50 515.00 17.50 re B Q
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 46.00 424.20 Tm (TNS / Failing Setup Endpoints) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 246.50 424.20 Tm (0.000 ns \(0 / 2,252\)) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 351.50 424.20 Tm (0.000 ns \(0 / 2,252\)) Tj ET
+q 0.60 w 0.870 0.960 0.900 rg 455.50 422.50 34.00 11.50 re f Q
+BT /F2 8.20 Tf 0.080 0.450 0.200 rg 1 0 0 1 465.86 424.20 Tm (MET) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 525.45 424.20 Tm (0) Tj ET
+q 0.40 w 0.970 0.980 0.995 rg 0.820 0.860 0.910 RG 40.00 402.00 515.00 17.50 re B Q
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 46.00 406.70 Tm (Design WHS \(Worst Hold / Min Delay\)) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 269.05 406.70 Tm (+0.050 ns) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 374.05 406.70 Tm (+0.050 ns) Tj ET
+q 0.60 w 0.870 0.960 0.900 rg 455.50 405.00 34.00 11.50 re f Q
+BT /F2 8.20 Tf 0.080 0.450 0.200 rg 1 0 0 1 465.86 406.70 Tm (MET) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 511.10 406.70 Tm (0.000 ns) Tj ET
+q 0.40 w 1.000 1.000 1.000 rg 0.820 0.860 0.910 RG 40.00 384.50 515.00 17.50 re B Q
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 46.00 389.20 Tm (THS / Failing Hold Endpoints) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 246.50 389.20 Tm (0.000 ns \(0 / 2,250\)) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 351.50 389.20 Tm (0.000 ns \(0 / 2,250\)) Tj ET
+q 0.60 w 0.870 0.960 0.900 rg 455.50 387.50 34.00 11.50 re f Q
+BT /F2 8.20 Tf 0.080 0.450 0.200 rg 1 0 0 1 465.86 389.20 Tm (MET) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 525.45 389.20 Tm (0) Tj ET
+q 0.40 w 0.970 0.980 0.995 rg 0.820 0.860 0.910 RG 40.00 367.00 515.00 17.50 re B Q
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 46.00 371.70 Tm (WPWS \(Pulse Width Slack\)) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 267.00 371.70 Tm (+12.000 ns) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 374.05 371.70 Tm (+4.500 ns) Tj ET
+q 0.60 w 0.870 0.960 0.900 rg 455.50 370.00 34.00 11.50 re f Q
+BT /F2 8.20 Tf 0.080 0.450 0.200 rg 1 0 0 1 465.86 371.70 Tm (MET) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 509.05 371.70 Tm (-7.500 ns) Tj ET
+q 0.40 w 1.000 1.000 1.000 rg 0.820 0.860 0.910 RG 40.00 349.50 515.00 17.50 re B Q
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 46.00 354.20 Tm (Slice LUTs \(Logic only, 53,200 avail.\)) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 264.95 354.20 Tm (527 \(0.99%\)) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 369.95 354.20 Tm (527 \(0.99%\)) Tj ET
+q 0.60 w 0.870 0.960 0.900 rg 455.50 352.50 34.00 11.50 re f Q
+BT /F2 8.20 Tf 0.080 0.450 0.200 rg 1 0 0 1 465.86 354.20 Tm (MET) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 525.45 354.20 Tm (0) Tj ET
+q 0.40 w 0.970 0.980 0.995 rg 0.820 0.860 0.910 RG 40.00 332.00 515.00 17.50 re B Q
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 46.00 336.70 Tm (Slice Registers / Latches) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 252.65 336.70 Tm (1,149 \(1.08%\) / 0) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 357.65 336.70 Tm (1,149 \(1.08%\) / 0) Tj ET
+q 0.60 w 0.870 0.960 0.900 rg 455.50 335.00 34.00 11.50 re f Q
+BT /F2 8.20 Tf 0.080 0.450 0.200 rg 1 0 0 1 465.86 336.70 Tm (MET) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 525.45 336.70 Tm (0) Tj ET
+q 0.40 w 1.000 1.000 1.000 rg 0.820 0.860 0.910 RG 40.00 314.50 515.00 17.50 re B Q
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 46.00 319.20 Tm (F7 / F8 Muxes / CARRY4 / IOB / BUFG) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 244.45 319.20 Tm (136 / 64 / 7 / 11 / 1) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 349.45 319.20 Tm (136 / 64 / 7 / 11 / 1) Tj ET
+q 0.60 w 0.870 0.960 0.900 rg 455.50 317.50 34.00 11.50 re f Q
+BT /F2 8.20 Tf 0.080 0.450 0.200 rg 1 0 0 1 465.86 319.20 Tm (MET) Tj ET
+BT /F1 8.20 Tf 0.110 0.130 0.170 rg 1 0 0 1 525.45 319.20 Tm (0) Tj ET
+q 0.60 w 0.160 0.420 0.720 rg 40.00 285.50 4.00 15.00 re f Q
+BT /F2 11.00 Tf 0.090 0.160 0.290 rg 1 0 0 1 50.00 289.00 Tm (3.  Data Path Delay vs. Timing Budget \(Actual Delay vs. Remaining Slack\)) Tj ET
+q 0.80 w 0.820 0.860 0.910 RG 40.00 281.50 m 555.00 281.50 l S Q
+q 0.60 w 0.950 0.970 0.990 rg 0.820 0.860 0.910 RG 40.00 112.50 515.00 162.00 re B Q
+q 0.60 w 0.160 0.420 0.720 rg 54.00 256.50 10.00 8.00 re f Q
+BT /F1 7.80 Tf 0.110 0.130 0.170 rg 1 0 0 1 68.00 257.50 Tm (Actual Data Path Delay \(ns\)) Tj ET
+q 0.40 w 0.740 0.880 0.780 rg 0.080 0.450 0.200 RG 205.00 256.50 10.00 8.00 re B Q
+BT /F1 7.80 Tf 0.110 0.130 0.170 rg 1 0 0 1 219.00 257.50 Tm (Remaining Margin / Slack \(ns\)) Tj ET
+BT /F1 7.60 Tf 0.320 0.370 0.440 rg 1 0 0 1 470.80 257.50 Tm (Scale: 0 to 25.0 ns) Tj ET
+q 0.50 w 0.860 0.890 0.930 RG 170.00 248.50 m 170.00 132.50 l S Q
+BT /F1 7.20 Tf 0.320 0.370 0.440 rg 1 0 0 1 164.60 120.50 Tm (0ns) Tj ET
+q 0.50 w [3 2] 0 d 0.860 0.890 0.930 RG 218.00 248.50 m 218.00 132.50 l S Q
+BT /F1 7.20 Tf 0.320 0.370 0.440 rg 1 0 0 1 212.60 120.50 Tm (5ns) Tj ET
+q 0.50 w [3 2] 0 d 0.860 0.890 0.930 RG 266.00 248.50 m 266.00 132.50 l S Q
+BT /F1 7.20 Tf 0.320 0.370 0.440 rg 1 0 0 1 258.80 120.50 Tm (10ns) Tj ET
+q 0.50 w [3 2] 0 d 0.860 0.890 0.930 RG 314.00 248.50 m 314.00 132.50 l S Q
+BT /F1 7.20 Tf 0.320 0.370 0.440 rg 1 0 0 1 306.80 120.50 Tm (15ns) Tj ET
+q 0.50 w [3 2] 0 d 0.860 0.890 0.930 RG 362.00 248.50 m 362.00 132.50 l S Q
+BT /F1 7.20 Tf 0.320 0.370 0.440 rg 1 0 0 1 354.80 120.50 Tm (20ns) Tj ET
+q 0.50 w [3 2] 0 d 0.860 0.890 0.930 RG 410.00 248.50 m 410.00 132.50 l S Q
+BT /F1 7.20 Tf 0.320 0.370 0.440 rg 1 0 0 1 402.80 120.50 Tm (25ns) Tj ET
+BT /F1 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 50.00 232.50 Tm (Internal FF->FF \(40 MHz\)) Tj ET
+q 0.40 w 0.740 0.880 0.780 rg 0.080 0.450 0.200 RG 170.00 230.00 240.00 11.50 re B Q
+q 0.60 w 0.160 0.420 0.720 rg 170.00 230.00 48.31 11.50 re f Q
+BT /F1 7.20 Tf 0.320 0.370 0.440 rg 1 0 0 1 416.00 233.00 Tm (5.032 / 25 ns \(+19.015 ns slack\)) Tj ET
+BT /F2 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 50.00 214.50 Tm (Internal FF->FF \(100 MHz\)) Tj ET
+q 0.40 w 0.740 0.880 0.780 rg 0.080 0.450 0.200 RG 170.00 212.00 96.00 11.50 re B Q
+q 0.60 w 0.160 0.420 0.720 rg 170.00 212.00 48.31 11.50 re f Q
+BT /F1 7.20 Tf 0.320 0.370 0.440 rg 1 0 0 1 272.00 215.00 Tm (5.032 / 10 ns \(+4.015 ns slack\)) Tj ET
+BT /F1 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 50.00 196.50 Tm (ser_out Output \(40 MHz\)) Tj ET
+q 0.40 w 0.740 0.880 0.780 rg 0.080 0.450 0.200 RG 170.00 194.00 96.00 11.50 re B Q
+q 0.60 w 0.160 0.420 0.720 rg 170.00 194.00 43.83 11.50 re f Q
+BT /F1 7.20 Tf 0.320 0.370 0.440 rg 1 0 0 1 272.00 197.00 Tm (4.566 / 10 ns \(+5.434 ns slack\)) Tj ET
+BT /F2 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 50.00 178.50 Tm (ser_out Output \(100 MHz\)) Tj ET
+q 0.40 w 0.740 0.880 0.780 rg 0.080 0.450 0.200 RG 170.00 176.00 57.60 11.50 re B Q
+q 0.60 w 0.160 0.420 0.720 rg 170.00 176.00 43.83 11.50 re f Q
+BT /F1 7.20 Tf 0.320 0.370 0.440 rg 1 0 0 1 233.60 179.00 Tm (4.566 / 6 ns \(+1.434 ns slack\)) Tj ET
+BT /F1 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 50.00 160.50 Tm (ser_in Input \(40 MHz\)) Tj ET
+q 0.40 w 0.740 0.880 0.780 rg 0.080 0.450 0.200 RG 170.00 158.00 96.00 11.50 re B Q
+q 0.60 w 0.160 0.420 0.720 rg 170.00 158.00 23.06 11.50 re f Q
+BT /F1 7.20 Tf 0.320 0.370 0.440 rg 1 0 0 1 272.00 161.00 Tm (2.402 / 10 ns \(+7.642 ns slack\)) Tj ET
+BT /F2 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 50.00 142.50 Tm (ser_in Input \(100 MHz\)) Tj ET
+q 0.40 w 0.740 0.880 0.780 rg 0.080 0.450 0.200 RG 170.00 140.00 48.00 11.50 re B Q
+q 0.60 w 0.160 0.420 0.720 rg 170.00 140.00 23.06 11.50 re f Q
+BT /F1 7.20 Tf 0.320 0.370 0.440 rg 1 0 0 1 224.00 143.00 Tm (2.402 / 5 ns \(+2.642 ns slack\)) Tj ET
+q 0.60 w 0.820 0.860 0.910 RG 40.00 38.00 m 555.00 38.00 l S Q
+BT /F1 7.50 Tf 0.320 0.370 0.440 rg 1 0 0 1 40.00 25.00 Tm (UART Slave \(ass_uart_slave\) | xc7z020clg400-1 | Vivado 2024.2 Post-Synthesis STA Report) Tj ET
+BT /F2 7.50 Tf 0.320 0.370 0.440 rg 1 0 0 1 510.45 25.00 Tm (Page 1 of 2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 9595 >>
+stream
+q 0.60 w 0.090 0.160 0.290 rg 0.00 798.00 595.00 44.00 re f Q
+q 0.60 w 0.160 0.420 0.720 rg 0.00 795.50 595.00 2.50 re f Q
+BT /F2 13.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 40.00 815.00 Tm (Detailed Path Breakdown & Engineering Findings) Tj ET
+BT /F1 8.50 Tf 0.800 0.870 0.960 rg 1 0 0 1 423.25 815.00 Tm (ass_uart_slave | STA Comparison) Tj ET
+q 0.60 w 0.160 0.420 0.720 rg 40.00 765.00 4.00 15.00 re f Q
+BT /F2 11.00 Tf 0.090 0.160 0.290 rg 1 0 0 1 50.00 768.50 Tm (4.  Critical Paths Breakdown \(sta_worst_paths.rpt & Min Delay Path\)) Tj ET
+q 0.80 w 0.820 0.860 0.910 RG 40.00 761.00 m 555.00 761.00 l S Q
+q 0.50 w 0.090 0.160 0.290 rg 0.090 0.160 0.290 RG 40.00 732.50 515.00 21.50 re B Q
+BT /F2 8.30 Tf 1.000 1.000 1.000 rg 1 0 0 1 46.00 740.50 Tm (Path \(Source -> Destination\)) Tj ET
+BT /F2 8.30 Tf 1.000 1.000 1.000 rg 1 0 0 1 234.55 740.50 Tm (Levels) Tj ET
+BT /F2 8.30 Tf 1.000 1.000 1.000 rg 1 0 0 1 280.72 740.50 Tm (Data Delay \(Logic/Route\)) Tj ET
+BT /F2 8.30 Tf 1.000 1.000 1.000 rg 1 0 0 1 408.11 740.50 Tm (40 MHz Slack) Tj ET
+BT /F2 8.30 Tf 1.000 1.000 1.000 rg 1 0 0 1 485.87 740.50 Tm (100 MHz Slack) Tj ET
+q 0.40 w 1.000 1.000 1.000 rg 0.820 0.860 0.910 RG 40.00 713.00 515.00 19.50 re B Q
+BT /F3 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 46.00 719.70 Tm (serial_out_reg/C -> ser_out) Tj ET
+BT /F1 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 232.80 719.70 Tm (1 \(OBUF\)) Tj ET
+BT /F1 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 288.90 719.70 Tm (4.566 ns \(4.566 / 0.000\)) Tj ET
+BT /F1 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 404.60 719.70 Tm (+5.434 ns \(10ns\)) Tj ET
+BT /F1 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 486.50 719.70 Tm (+1.434 ns \(6ns\)) Tj ET
+q 0.40 w 0.970 0.980 0.995 rg 0.820 0.860 0.910 RG 40.00 693.50 515.00 19.50 re B Q
+BT /F3 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 46.00 700.20 Tm (ser_in -> RX_reg[7]/D) Tj ET
+BT /F1 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 230.90 700.20 Tm (2 \(IB+L2\)) Tj ET
+BT /F1 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 288.90 700.20 Tm (2.402 ns \(1.603 / 0.800\)) Tj ET
+BT /F1 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 404.60 700.20 Tm (+7.642 ns \(10ns\)) Tj ET
+BT /F1 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 486.50 700.20 Tm (+2.642 ns \(5ns\)) Tj ET
+q 0.40 w 1.000 1.000 1.000 rg 0.820 0.860 0.910 RG 40.00 674.00 515.00 19.50 re B Q
+BT /F3 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 46.00 680.70 Tm (ser_in -> detection_reg[0]/D) Tj ET
+BT /F1 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 232.80 680.70 Tm (1 \(IBUF\)) Tj ET
+BT /F1 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 288.90 680.70 Tm (2.286 ns \(1.487 / 0.800\)) Tj ET
+BT /F1 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 404.60 680.70 Tm (+7.681 ns \(10ns\)) Tj ET
+BT /F1 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 486.50 680.70 Tm (+2.681 ns \(5ns\)) Tj ET
+q 0.40 w 0.970 0.980 0.995 rg 0.820 0.860 0.910 RG 40.00 654.50 515.00 19.50 re B Q
+BT /F3 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 46.00 661.20 Tm (len_reg[5] -> addr_reg[0]/CE) Tj ET
+BT /F1 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 232.80 661.20 Tm (6 \(C4+L\)) Tj ET
+BT /F1 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 288.90 661.20 Tm (5.032 ns \(2.116 / 2.916\)) Tj ET
+BT /F1 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 402.70 661.20 Tm (+19.015 ns \(25ns\)) Tj ET
+BT /F1 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 484.60 661.20 Tm (+4.015 ns \(10ns\)) Tj ET
+q 0.40 w 1.000 1.000 1.000 rg 0.820 0.860 0.910 RG 40.00 635.00 515.00 19.50 re B Q
+BT /F3 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 46.00 641.70 Tm (detection_reg[0] -> [1]/D \(Hold\)) Tj ET
+BT /F1 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 236.60 641.70 Tm (0 \(FF\)) Tj ET
+BT /F1 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 288.90 641.70 Tm (0.233 ns \(0.147 / 0.086\)) Tj ET
+BT /F1 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 406.50 641.70 Tm (+0.050 ns \(Min\)) Tj ET
+BT /F1 7.60 Tf 0.110 0.130 0.170 rg 1 0 0 1 486.50 641.70 Tm (+0.050 ns \(Min\)) Tj ET
+q 0.60 w 0.160 0.420 0.720 rg 40.00 604.00 4.00 15.00 re f Q
+BT /F2 11.00 Tf 0.090 0.160 0.290 rg 1 0 0 1 50.00 607.50 Tm (5.  Key Engineering Analysis) Tj ET
+q 0.80 w 0.820 0.860 0.910 RG 40.00 600.00 m 555.00 600.00 l S Q
+q 0.60 w 0.950 0.970 0.990 rg 0.820 0.860 0.910 RG 40.00 506.00 515.00 87.00 re B Q
+q 0.60 w 0.080 0.550 0.520 rg 40.00 506.00 3.00 87.00 re f Q
+BT /F2 9.00 Tf 0.090 0.160 0.290 rg 1 0 0 1 50.00 578.00 Tm (1\) Why 100 MHz Over-Constraint Produced Identical Area \(527 LUTs\) and Delay \(5.032 ns\)) Tj ET
+BT /F1 8.10 Tf 0.110 0.130 0.170 rg 1 0 0 1 52.00 564.00 Tm (Vivado uses timing-driven synthesis. The worst internal FF->FF path has 5.032 ns data delay, 0.606 ns clock) Tj ET
+BT /F1 8.10 Tf 0.110 0.130 0.170 rg 1 0 0 1 52.00 551.80 Tm (uncertainty, and -0.145 ns skew, leaving +4.015 ns slack even at a 10.000 ns \(100 MHz\) period.) Tj ET
+BT /F1 8.10 Tf 0.110 0.130 0.170 rg 1 0 0 1 52.00 539.60 Tm (Estimated max frequency: T_min = 10.000 - 4.015 = 5.985 ns => F_max ~= 167.1 MHz \(pre-P&R\).) Tj ET
+BT /F1 8.10 Tf 0.110 0.130 0.170 rg 1 0 0 1 52.00 527.40 Tm (Because 100 MHz easily meets timing without extra optimization, Vivado kept minimum area \(527 LUTs\).) Tj ET
+BT /F1 8.10 Tf 0.110 0.130 0.170 rg 1 0 0 1 52.00 515.20 Tm (Area-vs-timing tradeoffs \(more LUTs, fewer logic levels\) only trigger near/below T_min \(~5.0-5.9 ns\).) Tj ET
+q 0.60 w 0.950 0.970 0.990 rg 0.820 0.860 0.910 RG 40.00 435.40 515.00 62.60 re B Q
+q 0.60 w 0.080 0.550 0.520 rg 40.00 435.40 3.00 62.60 re f Q
+BT /F2 9.00 Tf 0.090 0.160 0.290 rg 1 0 0 1 50.00 483.00 Tm (2\) Distinguishing Top-Level WNS \(I/O\) from Internal Logic Slack) Tj ET
+BT /F1 8.10 Tf 0.110 0.130 0.170 rg 1 0 0 1 52.00 469.00 Tm (sta_timing_summary.rpt reports WNS = +5.434 ns \(40 MHz\) and +1.434 ns \(100 MHz\), but sta_worst_paths.rpt) Tj ET
+BT /F1 8.10 Tf 0.110 0.130 0.170 rg 1 0 0 1 52.00 456.80 Tm (shows paths #1-#3 are external I/O paths \(ser_out FDPE+OBUF 4.566 ns; ser_in IBUF+LUT2 2.402 ns\).) Tj ET
+BT /F1 8.10 Tf 0.110 0.130 0.170 rg 1 0 0 1 52.00 444.60 Tm (The true internal clock critical path is path #4 \(len_reg[5] -> addr_reg[0]/CE\) with +19.015 / +4.015 ns.) Tj ET
+q 0.60 w 0.950 0.970 0.990 rg 0.820 0.860 0.910 RG 40.00 364.80 515.00 62.60 re B Q
+q 0.60 w 0.080 0.550 0.520 rg 40.00 364.80 3.00 62.60 re f Q
+BT /F2 9.00 Tf 0.090 0.160 0.290 rg 1 0 0 1 50.00 412.40 Tm (3\) check_timing Interpretation: partial_input_delay \(1\)) Tj ET
+BT /F1 8.10 Tf 0.110 0.130 0.170 rg 1 0 0 1 52.00 398.40 Tm (11 of 12 checks are 0 \(no unconstrained clocks, endpoints, loops, or latches\). The single item) Tj ET
+BT /F1 8.10 Tf 0.110 0.130 0.170 rg 1 0 0 1 52.00 386.20 Tm ('partial_input_delay \(1\)' is expected: ser_in uses set_max_delay -datapath_only, which disables async hold) Tj ET
+BT /F1 8.10 Tf 0.110 0.130 0.170 rg 1 0 0 1 52.00 374.00 Tm (checks while bounding max pad-to-FF routing delay.) Tj ET
+q 0.60 w 0.160 0.420 0.720 rg 40.00 333.80 4.00 15.00 re f Q
+BT /F2 11.00 Tf 0.090 0.160 0.290 rg 1 0 0 1 50.00 337.30 Tm (6.  RTL Optimization Insights & Production Recommendations) Tj ET
+q 0.80 w 0.820 0.860 0.910 RG 40.00 329.80 m 555.00 329.80 l S Q
+q 0.50 w 1.000 1.000 1.000 rg 0.820 0.860 0.910 RG 40.00 284.80 515.00 38.00 re B Q
+q 0.50 w 0.920 0.950 0.980 rg 0.820 0.860 0.910 RG 40.00 284.80 118.00 38.00 re B Q
+BT /F2 8.10 Tf 0.090 0.160 0.290 rg 1 0 0 1 48.00 300.80 Tm (Production XDC Sign-Off) Tj ET
+BT /F1 7.70 Tf 0.110 0.130 0.170 rg 1 0 0 1 166.00 307.80 Tm (Restore 40 MHz \(25.000 ns\) XDC for sign-off. Baud params \(D_BAUD_FREQ=144, D_BAUD_LIMIT=2981\)) Tj ET
+BT /F1 7.70 Tf 0.110 0.130 0.170 rg 1 0 0 1 166.00 294.80 Tm (are calibrated for 40 MHz; keeping 100 MHz needlessly tightens margin without hardware benefit.) Tj ET
+q 0.50 w 1.000 1.000 1.000 rg 0.820 0.860 0.910 RG 40.00 242.80 515.00 38.00 re B Q
+q 0.50 w 0.920 0.950 0.980 rg 0.820 0.860 0.910 RG 40.00 242.80 118.00 38.00 re B Q
+BT /F2 8.10 Tf 0.090 0.160 0.290 rg 1 0 0 1 48.00 258.80 Tm (RTL Critical Path) Tj ET
+BT /F1 7.70 Tf 0.110 0.130 0.170 rg 1 0 0 1 166.00 265.80 Tm (Path #4 corresponds to 'if \(count == len_reg - 1\)' in ass_uart_serdes.v \(CARRY4 x2, 6 levels\).) Tj ET
+BT /F1 7.70 Tf 0.110 0.130 0.170 rg 1 0 0 1 166.00 252.80 Tm (If targeting >167 MHz in future revisions, pre-register \(len_reg - 1\) to cut CARRY4 levels.) Tj ET
+q 0.50 w 1.000 1.000 1.000 rg 0.820 0.860 0.910 RG 40.00 200.80 515.00 38.00 re B Q
+q 0.50 w 0.920 0.950 0.980 rg 0.820 0.860 0.910 RG 40.00 200.80 118.00 38.00 re B Q
+BT /F2 8.10 Tf 0.090 0.160 0.290 rg 1 0 0 1 48.00 216.80 Tm (Register File Area \(~90%\)) Tj ET
+BT /F1 7.70 Tf 0.110 0.130 0.170 rg 1 0 0 1 166.00 223.80 Tm (ass_uart_rf.v uses async reset \(negedge rstb\) on 128x8 Register_block, preventing BRAM inference) Tj ET
+BT /F1 7.70 Tf 0.110 0.130 0.170 rg 1 0 0 1 166.00 210.80 Tm (and synthesizing 1,024 FDCE flops + 200 F7/F8 muxes. Synchronous/unreset RF would use 1 RAMB18.) Tj ET
+q 0.50 w 1.000 1.000 1.000 rg 0.820 0.860 0.910 RG 40.00 158.80 515.00 38.00 re B Q
+q 0.50 w 0.920 0.950 0.980 rg 0.820 0.860 0.910 RG 40.00 158.80 118.00 38.00 re B Q
+BT /F2 8.10 Tf 0.090 0.160 0.290 rg 1 0 0 1 48.00 174.80 Tm (Post-P&R Verification) Tj ET
+BT /F1 7.70 Tf 0.110 0.130 0.170 rg 1 0 0 1 166.00 181.80 Tm (Current paths show 'unplaced' estimated wire delays \(57.9% of internal delay\). Uncomment opt/place/) Tj ET
+BT /F1 7.70 Tf 0.110 0.130 0.170 rg 1 0 0 1 166.00 168.80 Tm (route_design in 1_STA/0_Script/sta.tcl for final physical timing sign-off.) Tj ET
+q 0.60 w 0.820 0.860 0.910 RG 40.00 38.00 m 555.00 38.00 l S Q
+BT /F1 7.50 Tf 0.320 0.370 0.440 rg 1 0 0 1 40.00 25.00 Tm (UART Slave \(ass_uart_slave\) | xc7z020clg400-1 | Vivado 2024.2 Post-Synthesis STA Report) Tj ET
+BT /F2 7.50 Tf 0.320 0.370 0.440 rg 1 0 0 1 510.45 25.00 Tm (Page 2 of 2) Tj ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000272 00000 n 
+0000000340 00000 n 
+0000000486 00000 n 
+0000016022 00000 n 
+0000016168 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+25814
+%%EOF

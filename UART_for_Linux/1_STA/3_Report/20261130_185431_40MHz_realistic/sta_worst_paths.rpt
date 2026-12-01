@@ -1,0 +1,588 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Mon Nov 30 18:54:31 2026
+| Host         : DESKTOP-HA40HAQ running 64-bit Ubuntu 24.04.2 LTS
+| Command      : report_timing -max_paths 10 -file ./2_Output/sta_worst_paths.rpt
+| Design       : ass_uart_slave
+| Device       : 7z020-clg400
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             5.434ns  (required time - arrival time)
+  Source:                 u_ass_uart_serdes/serial_out_reg/C
+                            (rising edge-triggered cell FDPE clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            ser_out
+                            (output port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk
+  Path Type:              Max at Slow Process Corner
+  Requirement:            10.000ns  (MaxDelay Path 10.000ns)
+  Data Path Delay:        4.566ns  (logic 4.566ns (100.000%)  route 0.000ns (0.000%))
+  Logic Levels:           1  (OBUF=1)
+  Output Delay:           0.000ns
+  Timing Exception:       MaxDelay Path 10.000ns -datapath_only
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  u_ass_uart_serdes/serial_out_reg/C
+                         FDPE (Prop_fdpe_C_Q)         0.588     0.588 r  u_ass_uart_serdes/serial_out_reg/Q
+                         net (fo=1, unplaced)         0.000     0.588    ser_out_OBUF
+                         OBUF (Prop_obuf_I_O)         3.978     4.566 r  ser_out_OBUF_inst/O
+                         net (fo=0)                   0.000     4.566    ser_out
+                                                                      r  ser_out (OUT)
+  -------------------------------------------------------------------    -------------------
+
+                         max delay                   10.000    10.000    
+                         output delay                -0.000    10.000    
+  -------------------------------------------------------------------
+                         required time                         10.000    
+                         arrival time                          -4.566    
+  -------------------------------------------------------------------
+                         slack                                  5.434    
+
+Slack (MET) :             7.642ns  (required time - arrival time)
+  Source:                 ser_in
+                            (input port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            u_ass_uart_serdes/RX_reg[7]/D
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (MaxDelay Path 10.000ns)
+  Data Path Delay:        2.402ns  (logic 1.603ns (66.712%)  route 0.800ns (33.288%))
+  Logic Levels:           2  (IBUF=1 LUT2=1)
+  Input Delay:            0.000ns
+  Timing Exception:       MaxDelay Path 10.000ns -datapath_only
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         input delay                  0.000     0.000    
+                                                      0.000     0.000 r  ser_in (IN)
+                         net (fo=0)                   0.000     0.000    ser_in
+                         IBUF (Prop_ibuf_I_O)         1.487     1.487 r  ser_in_IBUF_inst/O
+                         net (fo=2, unplaced)         0.800     2.286    u_ass_uart_serdes/D[0]
+                         LUT2 (Prop_lut2_I1_O)        0.116     2.402 r  u_ass_uart_serdes/RX[7]_i_2/O
+                         net (fo=1, unplaced)         0.000     2.402    u_ass_uart_serdes/RX0_in[7]
+                         FDCE                                         r  u_ass_uart_serdes/RX_reg[7]/D
+  -------------------------------------------------------------------    -------------------
+
+                         max delay                   10.000    10.000    
+                         FDCE (Setup_fdce_C_D)        0.044    10.044    u_ass_uart_serdes/RX_reg[7]
+  -------------------------------------------------------------------
+                         required time                         10.044    
+                         arrival time                          -2.402    
+  -------------------------------------------------------------------
+                         slack                                  7.642    
+
+Slack (MET) :             7.681ns  (required time - arrival time)
+  Source:                 ser_in
+                            (input port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            u_ass_uart_serdes/detection_reg[0]/D
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (MaxDelay Path 10.000ns)
+  Data Path Delay:        2.286ns  (logic 1.487ns (65.023%)  route 0.800ns (34.977%))
+  Logic Levels:           1  (IBUF=1)
+  Input Delay:            0.000ns
+  Timing Exception:       MaxDelay Path 10.000ns -datapath_only
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         input delay                  0.000     0.000    
+                                                      0.000     0.000 r  ser_in (IN)
+                         net (fo=0)                   0.000     0.000    ser_in
+                         IBUF (Prop_ibuf_I_O)         1.487     1.487 r  ser_in_IBUF_inst/O
+                         net (fo=2, unplaced)         0.800     2.286    u_ass_uart_serdes/D[0]
+                         FDCE                                         r  u_ass_uart_serdes/detection_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         max delay                   10.000    10.000    
+                         FDCE (Setup_fdce_C_D)       -0.033     9.967    u_ass_uart_serdes/detection_reg[0]
+  -------------------------------------------------------------------
+                         required time                          9.967    
+                         arrival time                          -2.286    
+  -------------------------------------------------------------------
+                         slack                                  7.681    
+
+Slack (MET) :             19.015ns  (required time - arrival time)
+  Source:                 u_ass_uart_serdes/len_reg_reg[5]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            u_ass_uart_serdes/addr_reg_reg[0]/CE
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            25.000ns  (clk rise@25.000ns - clk rise@0.000ns)
+  Data Path Delay:        5.032ns  (logic 2.116ns (42.051%)  route 2.916ns (57.949%))
+  Logic Levels:           6  (CARRY4=2 LUT3=1 LUT6=3)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.706ns = ( 27.706 - 25.000 ) 
+    Source Clock Delay      (SCD):    2.971ns
+    Clock Pessimism Removal (CPR):    0.121ns
+  Clock Uncertainty:      0.606ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE + UU
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.200ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+    User Uncertainty         (UU):    0.500ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         1.487     1.487 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.800     2.286    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.101     2.387 r  clk_IBUF_BUFG_inst/O
+                         net (fo=1149, unplaced)      0.584     2.971    u_ass_uart_serdes/CLK
+                         FDCE                                         r  u_ass_uart_serdes/len_reg_reg[5]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.478     3.449 r  u_ass_uart_serdes/len_reg_reg[5]/Q
+                         net (fo=2, unplaced)         0.976     4.425    u_ass_uart_serdes/len_reg[5]
+                         LUT6 (Prop_lut6_I0_O)        0.295     4.720 r  u_ass_uart_serdes/p_state1_carry_i_5/O
+                         net (fo=9, unplaced)         0.490     5.210    u_ass_uart_serdes/p_state1_carry_i_5_n_0
+                         LUT3 (Prop_lut3_I1_O)        0.124     5.334 r  u_ass_uart_serdes/p_state1_carry__0_i_3/O
+                         net (fo=1, unplaced)         0.000     5.334    u_ass_uart_serdes/p_state1_carry__0_i_3_n_0
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533     5.867 r  u_ass_uart_serdes/p_state1_carry__0/CO[3]
+                         net (fo=1, unplaced)         0.000     5.867    u_ass_uart_serdes/p_state1_carry__0_n_0
+                         CARRY4 (Prop_carry4_CI_CO[2])
+                                                      0.252     6.119 f  u_ass_uart_serdes/p_state1_carry__1/CO[2]
+                         net (fo=9, unplaced)         0.493     6.612    u_ass_uart_serdes/p_state1_carry__1_n_1
+                         LUT6 (Prop_lut6_I4_O)        0.310     6.922 r  u_ass_uart_serdes/addr_reg[6]_i_3/O
+                         net (fo=1, unplaced)         0.449     7.371    u_ass_uart_serdes/addr_reg[6]_i_3_n_0
+                         LUT6 (Prop_lut6_I0_O)        0.124     7.495 r  u_ass_uart_serdes/addr_reg[6]_i_1/O
+                         net (fo=7, unplaced)         0.508     8.003    u_ass_uart_serdes/addr_reg
+                         FDCE                                         r  u_ass_uart_serdes/addr_reg_reg[0]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       25.000    25.000 r  
+                                                      0.000    25.000 r  clk (IN)
+                         net (fo=0)                   0.000    25.000    clk
+                         IBUF (Prop_ibuf_I_O)         1.416    26.416 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.760    27.176    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.091    27.267 r  clk_IBUF_BUFG_inst/O
+                         net (fo=1149, unplaced)      0.439    27.706    u_ass_uart_serdes/CLK
+                         FDCE                                         r  u_ass_uart_serdes/addr_reg_reg[0]/C
+                         clock pessimism              0.121    27.826    
+                         clock uncertainty           -0.606    27.220    
+                         FDCE (Setup_fdce_C_CE)      -0.202    27.018    u_ass_uart_serdes/addr_reg_reg[0]
+  -------------------------------------------------------------------
+                         required time                         27.018    
+                         arrival time                          -8.003    
+  -------------------------------------------------------------------
+                         slack                                 19.015    
+
+Slack (MET) :             19.015ns  (required time - arrival time)
+  Source:                 u_ass_uart_serdes/len_reg_reg[5]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            u_ass_uart_serdes/addr_reg_reg[1]/CE
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            25.000ns  (clk rise@25.000ns - clk rise@0.000ns)
+  Data Path Delay:        5.032ns  (logic 2.116ns (42.051%)  route 2.916ns (57.949%))
+  Logic Levels:           6  (CARRY4=2 LUT3=1 LUT6=3)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.706ns = ( 27.706 - 25.000 ) 
+    Source Clock Delay      (SCD):    2.971ns
+    Clock Pessimism Removal (CPR):    0.121ns
+  Clock Uncertainty:      0.606ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE + UU
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.200ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+    User Uncertainty         (UU):    0.500ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         1.487     1.487 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.800     2.286    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.101     2.387 r  clk_IBUF_BUFG_inst/O
+                         net (fo=1149, unplaced)      0.584     2.971    u_ass_uart_serdes/CLK
+                         FDCE                                         r  u_ass_uart_serdes/len_reg_reg[5]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.478     3.449 r  u_ass_uart_serdes/len_reg_reg[5]/Q
+                         net (fo=2, unplaced)         0.976     4.425    u_ass_uart_serdes/len_reg[5]
+                         LUT6 (Prop_lut6_I0_O)        0.295     4.720 r  u_ass_uart_serdes/p_state1_carry_i_5/O
+                         net (fo=9, unplaced)         0.490     5.210    u_ass_uart_serdes/p_state1_carry_i_5_n_0
+                         LUT3 (Prop_lut3_I1_O)        0.124     5.334 r  u_ass_uart_serdes/p_state1_carry__0_i_3/O
+                         net (fo=1, unplaced)         0.000     5.334    u_ass_uart_serdes/p_state1_carry__0_i_3_n_0
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533     5.867 r  u_ass_uart_serdes/p_state1_carry__0/CO[3]
+                         net (fo=1, unplaced)         0.000     5.867    u_ass_uart_serdes/p_state1_carry__0_n_0
+                         CARRY4 (Prop_carry4_CI_CO[2])
+                                                      0.252     6.119 f  u_ass_uart_serdes/p_state1_carry__1/CO[2]
+                         net (fo=9, unplaced)         0.493     6.612    u_ass_uart_serdes/p_state1_carry__1_n_1
+                         LUT6 (Prop_lut6_I4_O)        0.310     6.922 r  u_ass_uart_serdes/addr_reg[6]_i_3/O
+                         net (fo=1, unplaced)         0.449     7.371    u_ass_uart_serdes/addr_reg[6]_i_3_n_0
+                         LUT6 (Prop_lut6_I0_O)        0.124     7.495 r  u_ass_uart_serdes/addr_reg[6]_i_1/O
+                         net (fo=7, unplaced)         0.508     8.003    u_ass_uart_serdes/addr_reg
+                         FDCE                                         r  u_ass_uart_serdes/addr_reg_reg[1]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       25.000    25.000 r  
+                                                      0.000    25.000 r  clk (IN)
+                         net (fo=0)                   0.000    25.000    clk
+                         IBUF (Prop_ibuf_I_O)         1.416    26.416 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.760    27.176    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.091    27.267 r  clk_IBUF_BUFG_inst/O
+                         net (fo=1149, unplaced)      0.439    27.706    u_ass_uart_serdes/CLK
+                         FDCE                                         r  u_ass_uart_serdes/addr_reg_reg[1]/C
+                         clock pessimism              0.121    27.826    
+                         clock uncertainty           -0.606    27.220    
+                         FDCE (Setup_fdce_C_CE)      -0.202    27.018    u_ass_uart_serdes/addr_reg_reg[1]
+  -------------------------------------------------------------------
+                         required time                         27.018    
+                         arrival time                          -8.003    
+  -------------------------------------------------------------------
+                         slack                                 19.015    
+
+Slack (MET) :             19.015ns  (required time - arrival time)
+  Source:                 u_ass_uart_serdes/len_reg_reg[5]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            u_ass_uart_serdes/addr_reg_reg[2]/CE
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            25.000ns  (clk rise@25.000ns - clk rise@0.000ns)
+  Data Path Delay:        5.032ns  (logic 2.116ns (42.051%)  route 2.916ns (57.949%))
+  Logic Levels:           6  (CARRY4=2 LUT3=1 LUT6=3)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.706ns = ( 27.706 - 25.000 ) 
+    Source Clock Delay      (SCD):    2.971ns
+    Clock Pessimism Removal (CPR):    0.121ns
+  Clock Uncertainty:      0.606ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE + UU
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.200ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+    User Uncertainty         (UU):    0.500ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         1.487     1.487 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.800     2.286    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.101     2.387 r  clk_IBUF_BUFG_inst/O
+                         net (fo=1149, unplaced)      0.584     2.971    u_ass_uart_serdes/CLK
+                         FDCE                                         r  u_ass_uart_serdes/len_reg_reg[5]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.478     3.449 r  u_ass_uart_serdes/len_reg_reg[5]/Q
+                         net (fo=2, unplaced)         0.976     4.425    u_ass_uart_serdes/len_reg[5]
+                         LUT6 (Prop_lut6_I0_O)        0.295     4.720 r  u_ass_uart_serdes/p_state1_carry_i_5/O
+                         net (fo=9, unplaced)         0.490     5.210    u_ass_uart_serdes/p_state1_carry_i_5_n_0
+                         LUT3 (Prop_lut3_I1_O)        0.124     5.334 r  u_ass_uart_serdes/p_state1_carry__0_i_3/O
+                         net (fo=1, unplaced)         0.000     5.334    u_ass_uart_serdes/p_state1_carry__0_i_3_n_0
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533     5.867 r  u_ass_uart_serdes/p_state1_carry__0/CO[3]
+                         net (fo=1, unplaced)         0.000     5.867    u_ass_uart_serdes/p_state1_carry__0_n_0
+                         CARRY4 (Prop_carry4_CI_CO[2])
+                                                      0.252     6.119 f  u_ass_uart_serdes/p_state1_carry__1/CO[2]
+                         net (fo=9, unplaced)         0.493     6.612    u_ass_uart_serdes/p_state1_carry__1_n_1
+                         LUT6 (Prop_lut6_I4_O)        0.310     6.922 r  u_ass_uart_serdes/addr_reg[6]_i_3/O
+                         net (fo=1, unplaced)         0.449     7.371    u_ass_uart_serdes/addr_reg[6]_i_3_n_0
+                         LUT6 (Prop_lut6_I0_O)        0.124     7.495 r  u_ass_uart_serdes/addr_reg[6]_i_1/O
+                         net (fo=7, unplaced)         0.508     8.003    u_ass_uart_serdes/addr_reg
+                         FDCE                                         r  u_ass_uart_serdes/addr_reg_reg[2]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       25.000    25.000 r  
+                                                      0.000    25.000 r  clk (IN)
+                         net (fo=0)                   0.000    25.000    clk
+                         IBUF (Prop_ibuf_I_O)         1.416    26.416 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.760    27.176    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.091    27.267 r  clk_IBUF_BUFG_inst/O
+                         net (fo=1149, unplaced)      0.439    27.706    u_ass_uart_serdes/CLK
+                         FDCE                                         r  u_ass_uart_serdes/addr_reg_reg[2]/C
+                         clock pessimism              0.121    27.826    
+                         clock uncertainty           -0.606    27.220    
+                         FDCE (Setup_fdce_C_CE)      -0.202    27.018    u_ass_uart_serdes/addr_reg_reg[2]
+  -------------------------------------------------------------------
+                         required time                         27.018    
+                         arrival time                          -8.003    
+  -------------------------------------------------------------------
+                         slack                                 19.015    
+
+Slack (MET) :             19.015ns  (required time - arrival time)
+  Source:                 u_ass_uart_serdes/len_reg_reg[5]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            u_ass_uart_serdes/addr_reg_reg[3]/CE
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            25.000ns  (clk rise@25.000ns - clk rise@0.000ns)
+  Data Path Delay:        5.032ns  (logic 2.116ns (42.051%)  route 2.916ns (57.949%))
+  Logic Levels:           6  (CARRY4=2 LUT3=1 LUT6=3)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.706ns = ( 27.706 - 25.000 ) 
+    Source Clock Delay      (SCD):    2.971ns
+    Clock Pessimism Removal (CPR):    0.121ns
+  Clock Uncertainty:      0.606ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE + UU
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.200ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+    User Uncertainty         (UU):    0.500ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         1.487     1.487 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.800     2.286    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.101     2.387 r  clk_IBUF_BUFG_inst/O
+                         net (fo=1149, unplaced)      0.584     2.971    u_ass_uart_serdes/CLK
+                         FDCE                                         r  u_ass_uart_serdes/len_reg_reg[5]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.478     3.449 r  u_ass_uart_serdes/len_reg_reg[5]/Q
+                         net (fo=2, unplaced)         0.976     4.425    u_ass_uart_serdes/len_reg[5]
+                         LUT6 (Prop_lut6_I0_O)        0.295     4.720 r  u_ass_uart_serdes/p_state1_carry_i_5/O
+                         net (fo=9, unplaced)         0.490     5.210    u_ass_uart_serdes/p_state1_carry_i_5_n_0
+                         LUT3 (Prop_lut3_I1_O)        0.124     5.334 r  u_ass_uart_serdes/p_state1_carry__0_i_3/O
+                         net (fo=1, unplaced)         0.000     5.334    u_ass_uart_serdes/p_state1_carry__0_i_3_n_0
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533     5.867 r  u_ass_uart_serdes/p_state1_carry__0/CO[3]
+                         net (fo=1, unplaced)         0.000     5.867    u_ass_uart_serdes/p_state1_carry__0_n_0
+                         CARRY4 (Prop_carry4_CI_CO[2])
+                                                      0.252     6.119 f  u_ass_uart_serdes/p_state1_carry__1/CO[2]
+                         net (fo=9, unplaced)         0.493     6.612    u_ass_uart_serdes/p_state1_carry__1_n_1
+                         LUT6 (Prop_lut6_I4_O)        0.310     6.922 r  u_ass_uart_serdes/addr_reg[6]_i_3/O
+                         net (fo=1, unplaced)         0.449     7.371    u_ass_uart_serdes/addr_reg[6]_i_3_n_0
+                         LUT6 (Prop_lut6_I0_O)        0.124     7.495 r  u_ass_uart_serdes/addr_reg[6]_i_1/O
+                         net (fo=7, unplaced)         0.508     8.003    u_ass_uart_serdes/addr_reg
+                         FDCE                                         r  u_ass_uart_serdes/addr_reg_reg[3]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       25.000    25.000 r  
+                                                      0.000    25.000 r  clk (IN)
+                         net (fo=0)                   0.000    25.000    clk
+                         IBUF (Prop_ibuf_I_O)         1.416    26.416 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.760    27.176    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.091    27.267 r  clk_IBUF_BUFG_inst/O
+                         net (fo=1149, unplaced)      0.439    27.706    u_ass_uart_serdes/CLK
+                         FDCE                                         r  u_ass_uart_serdes/addr_reg_reg[3]/C
+                         clock pessimism              0.121    27.826    
+                         clock uncertainty           -0.606    27.220    
+                         FDCE (Setup_fdce_C_CE)      -0.202    27.018    u_ass_uart_serdes/addr_reg_reg[3]
+  -------------------------------------------------------------------
+                         required time                         27.018    
+                         arrival time                          -8.003    
+  -------------------------------------------------------------------
+                         slack                                 19.015    
+
+Slack (MET) :             19.015ns  (required time - arrival time)
+  Source:                 u_ass_uart_serdes/len_reg_reg[5]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            u_ass_uart_serdes/addr_reg_reg[4]/CE
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            25.000ns  (clk rise@25.000ns - clk rise@0.000ns)
+  Data Path Delay:        5.032ns  (logic 2.116ns (42.051%)  route 2.916ns (57.949%))
+  Logic Levels:           6  (CARRY4=2 LUT3=1 LUT6=3)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.706ns = ( 27.706 - 25.000 ) 
+    Source Clock Delay      (SCD):    2.971ns
+    Clock Pessimism Removal (CPR):    0.121ns
+  Clock Uncertainty:      0.606ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE + UU
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.200ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+    User Uncertainty         (UU):    0.500ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         1.487     1.487 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.800     2.286    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.101     2.387 r  clk_IBUF_BUFG_inst/O
+                         net (fo=1149, unplaced)      0.584     2.971    u_ass_uart_serdes/CLK
+                         FDCE                                         r  u_ass_uart_serdes/len_reg_reg[5]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.478     3.449 r  u_ass_uart_serdes/len_reg_reg[5]/Q
+                         net (fo=2, unplaced)         0.976     4.425    u_ass_uart_serdes/len_reg[5]
+                         LUT6 (Prop_lut6_I0_O)        0.295     4.720 r  u_ass_uart_serdes/p_state1_carry_i_5/O
+                         net (fo=9, unplaced)         0.490     5.210    u_ass_uart_serdes/p_state1_carry_i_5_n_0
+                         LUT3 (Prop_lut3_I1_O)        0.124     5.334 r  u_ass_uart_serdes/p_state1_carry__0_i_3/O
+                         net (fo=1, unplaced)         0.000     5.334    u_ass_uart_serdes/p_state1_carry__0_i_3_n_0
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533     5.867 r  u_ass_uart_serdes/p_state1_carry__0/CO[3]
+                         net (fo=1, unplaced)         0.000     5.867    u_ass_uart_serdes/p_state1_carry__0_n_0
+                         CARRY4 (Prop_carry4_CI_CO[2])
+                                                      0.252     6.119 f  u_ass_uart_serdes/p_state1_carry__1/CO[2]
+                         net (fo=9, unplaced)         0.493     6.612    u_ass_uart_serdes/p_state1_carry__1_n_1
+                         LUT6 (Prop_lut6_I4_O)        0.310     6.922 r  u_ass_uart_serdes/addr_reg[6]_i_3/O
+                         net (fo=1, unplaced)         0.449     7.371    u_ass_uart_serdes/addr_reg[6]_i_3_n_0
+                         LUT6 (Prop_lut6_I0_O)        0.124     7.495 r  u_ass_uart_serdes/addr_reg[6]_i_1/O
+                         net (fo=7, unplaced)         0.508     8.003    u_ass_uart_serdes/addr_reg
+                         FDCE                                         r  u_ass_uart_serdes/addr_reg_reg[4]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       25.000    25.000 r  
+                                                      0.000    25.000 r  clk (IN)
+                         net (fo=0)                   0.000    25.000    clk
+                         IBUF (Prop_ibuf_I_O)         1.416    26.416 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.760    27.176    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.091    27.267 r  clk_IBUF_BUFG_inst/O
+                         net (fo=1149, unplaced)      0.439    27.706    u_ass_uart_serdes/CLK
+                         FDCE                                         r  u_ass_uart_serdes/addr_reg_reg[4]/C
+                         clock pessimism              0.121    27.826    
+                         clock uncertainty           -0.606    27.220    
+                         FDCE (Setup_fdce_C_CE)      -0.202    27.018    u_ass_uart_serdes/addr_reg_reg[4]
+  -------------------------------------------------------------------
+                         required time                         27.018    
+                         arrival time                          -8.003    
+  -------------------------------------------------------------------
+                         slack                                 19.015    
+
+Slack (MET) :             19.015ns  (required time - arrival time)
+  Source:                 u_ass_uart_serdes/len_reg_reg[5]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            u_ass_uart_serdes/addr_reg_reg[5]/CE
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            25.000ns  (clk rise@25.000ns - clk rise@0.000ns)
+  Data Path Delay:        5.032ns  (logic 2.116ns (42.051%)  route 2.916ns (57.949%))
+  Logic Levels:           6  (CARRY4=2 LUT3=1 LUT6=3)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.706ns = ( 27.706 - 25.000 ) 
+    Source Clock Delay      (SCD):    2.971ns
+    Clock Pessimism Removal (CPR):    0.121ns
+  Clock Uncertainty:      0.606ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE + UU
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.200ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+    User Uncertainty         (UU):    0.500ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         1.487     1.487 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.800     2.286    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.101     2.387 r  clk_IBUF_BUFG_inst/O
+                         net (fo=1149, unplaced)      0.584     2.971    u_ass_uart_serdes/CLK
+                         FDCE                                         r  u_ass_uart_serdes/len_reg_reg[5]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.478     3.449 r  u_ass_uart_serdes/len_reg_reg[5]/Q
+                         net (fo=2, unplaced)         0.976     4.425    u_ass_uart_serdes/len_reg[5]
+                         LUT6 (Prop_lut6_I0_O)        0.295     4.720 r  u_ass_uart_serdes/p_state1_carry_i_5/O
+                         net (fo=9, unplaced)         0.490     5.210    u_ass_uart_serdes/p_state1_carry_i_5_n_0
+                         LUT3 (Prop_lut3_I1_O)        0.124     5.334 r  u_ass_uart_serdes/p_state1_carry__0_i_3/O
+                         net (fo=1, unplaced)         0.000     5.334    u_ass_uart_serdes/p_state1_carry__0_i_3_n_0
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533     5.867 r  u_ass_uart_serdes/p_state1_carry__0/CO[3]
+                         net (fo=1, unplaced)         0.000     5.867    u_ass_uart_serdes/p_state1_carry__0_n_0
+                         CARRY4 (Prop_carry4_CI_CO[2])
+                                                      0.252     6.119 f  u_ass_uart_serdes/p_state1_carry__1/CO[2]
+                         net (fo=9, unplaced)         0.493     6.612    u_ass_uart_serdes/p_state1_carry__1_n_1
+                         LUT6 (Prop_lut6_I4_O)        0.310     6.922 r  u_ass_uart_serdes/addr_reg[6]_i_3/O
+                         net (fo=1, unplaced)         0.449     7.371    u_ass_uart_serdes/addr_reg[6]_i_3_n_0
+                         LUT6 (Prop_lut6_I0_O)        0.124     7.495 r  u_ass_uart_serdes/addr_reg[6]_i_1/O
+                         net (fo=7, unplaced)         0.508     8.003    u_ass_uart_serdes/addr_reg
+                         FDCE                                         r  u_ass_uart_serdes/addr_reg_reg[5]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       25.000    25.000 r  
+                                                      0.000    25.000 r  clk (IN)
+                         net (fo=0)                   0.000    25.000    clk
+                         IBUF (Prop_ibuf_I_O)         1.416    26.416 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.760    27.176    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.091    27.267 r  clk_IBUF_BUFG_inst/O
+                         net (fo=1149, unplaced)      0.439    27.706    u_ass_uart_serdes/CLK
+                         FDCE                                         r  u_ass_uart_serdes/addr_reg_reg[5]/C
+                         clock pessimism              0.121    27.826    
+                         clock uncertainty           -0.606    27.220    
+                         FDCE (Setup_fdce_C_CE)      -0.202    27.018    u_ass_uart_serdes/addr_reg_reg[5]
+  -------------------------------------------------------------------
+                         required time                         27.018    
+                         arrival time                          -8.003    
+  -------------------------------------------------------------------
+                         slack                                 19.015    
+
+Slack (MET) :             19.015ns  (required time - arrival time)
+  Source:                 u_ass_uart_serdes/len_reg_reg[5]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            u_ass_uart_serdes/addr_reg_reg[6]/CE
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            25.000ns  (clk rise@25.000ns - clk rise@0.000ns)
+  Data Path Delay:        5.032ns  (logic 2.116ns (42.051%)  route 2.916ns (57.949%))
+  Logic Levels:           6  (CARRY4=2 LUT3=1 LUT6=3)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.706ns = ( 27.706 - 25.000 ) 
+    Source Clock Delay      (SCD):    2.971ns
+    Clock Pessimism Removal (CPR):    0.121ns
+  Clock Uncertainty:      0.606ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE + UU
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.200ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+    User Uncertainty         (UU):    0.500ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         1.487     1.487 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.800     2.286    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.101     2.387 r  clk_IBUF_BUFG_inst/O
+                         net (fo=1149, unplaced)      0.584     2.971    u_ass_uart_serdes/CLK
+                         FDCE                                         r  u_ass_uart_serdes/len_reg_reg[5]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.478     3.449 r  u_ass_uart_serdes/len_reg_reg[5]/Q
+                         net (fo=2, unplaced)         0.976     4.425    u_ass_uart_serdes/len_reg[5]
+                         LUT6 (Prop_lut6_I0_O)        0.295     4.720 r  u_ass_uart_serdes/p_state1_carry_i_5/O
+                         net (fo=9, unplaced)         0.490     5.210    u_ass_uart_serdes/p_state1_carry_i_5_n_0
+                         LUT3 (Prop_lut3_I1_O)        0.124     5.334 r  u_ass_uart_serdes/p_state1_carry__0_i_3/O
+                         net (fo=1, unplaced)         0.000     5.334    u_ass_uart_serdes/p_state1_carry__0_i_3_n_0
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533     5.867 r  u_ass_uart_serdes/p_state1_carry__0/CO[3]
+                         net (fo=1, unplaced)         0.000     5.867    u_ass_uart_serdes/p_state1_carry__0_n_0
+                         CARRY4 (Prop_carry4_CI_CO[2])
+                                                      0.252     6.119 f  u_ass_uart_serdes/p_state1_carry__1/CO[2]
+                         net (fo=9, unplaced)         0.493     6.612    u_ass_uart_serdes/p_state1_carry__1_n_1
+                         LUT6 (Prop_lut6_I4_O)        0.310     6.922 r  u_ass_uart_serdes/addr_reg[6]_i_3/O
+                         net (fo=1, unplaced)         0.449     7.371    u_ass_uart_serdes/addr_reg[6]_i_3_n_0
+                         LUT6 (Prop_lut6_I0_O)        0.124     7.495 r  u_ass_uart_serdes/addr_reg[6]_i_1/O
+                         net (fo=7, unplaced)         0.508     8.003    u_ass_uart_serdes/addr_reg
+                         FDCE                                         r  u_ass_uart_serdes/addr_reg_reg[6]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       25.000    25.000 r  
+                                                      0.000    25.000 r  clk (IN)
+                         net (fo=0)                   0.000    25.000    clk
+                         IBUF (Prop_ibuf_I_O)         1.416    26.416 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.760    27.176    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.091    27.267 r  clk_IBUF_BUFG_inst/O
+                         net (fo=1149, unplaced)      0.439    27.706    u_ass_uart_serdes/CLK
+                         FDCE                                         r  u_ass_uart_serdes/addr_reg_reg[6]/C
+                         clock pessimism              0.121    27.826    
+                         clock uncertainty           -0.606    27.220    
+                         FDCE (Setup_fdce_C_CE)      -0.202    27.018    u_ass_uart_serdes/addr_reg_reg[6]
+  -------------------------------------------------------------------
+                         required time                         27.018    
+                         arrival time                          -8.003    
+  -------------------------------------------------------------------
+                         slack                                 19.015    
+
+
+
+

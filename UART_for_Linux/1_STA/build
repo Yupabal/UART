@@ -1,0 +1,18 @@
+set -e
+
+# 1. Copy synthesis checkpoint and run STA + Netlist/SDF export
+cp ../0_Synthesis/2_Output/ass_uart_slave_synth.dcp ./1_Input/
+#vivado -mode gui -source ./0_Script/sta.tcl ${1:+-tclargs $1} &
+vivado -mode batch -source ./0_Script/sta.tcl ${1:+-tclargs $1}
+
+# 2. Post-Synthesis Timing Simulation (Netlist + SDF)
+xvlog ./2_Output/ass_uart_slave_timesim.v \
+      ../0_Synthesis/1_Input/Testbench/* \
+      $XILINX_VIVADO/data/verilog/src/glbl.v
+
+xelab tb glbl -s testbench --debug wave \
+      -L simprims_ver -L unisims_ver \
+      -maxdelay -transport_int_delays -pulse_r 0 -pulse_e 0 \
+      -sdfmax /tb/dut=./2_Output/ass_uart_slave_timesim.sdf
+
+xsim testbench -gui -wdb sim_tb.wdb -tclbatch ./0_Script/sim.tcl &

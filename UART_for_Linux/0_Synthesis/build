@@ -1,0 +1,2 @@
+#vivado -mode gui -source ./0_Script/synth.tcl ${1:+-tclargs $1} &
+vivado -mode batch -source ./0_Script/synth.tcl ${1:+-tclargs $1}
